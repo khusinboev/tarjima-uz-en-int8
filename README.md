@@ -1,5 +1,3 @@
-> **Yuklash davom etmoqda.** Model fayllari hali to‘liq joylanmagan.
-
 # Tarjima · O‘zbekcha ↔ English
 
 O‘zbek lotin yozuvi (`uzn_Latn`) va ingliz tili (`eng_Latn`) orasida ikki tomonga tarjima qiladigan ixcham model. Tarjima ilovasidagi ushbu nusxa CPU’da 4 ta oqim bilan ishlaydi. Fayllar va kutubxonalar o‘rnatilgach, tarjima internet talab qilmaydi.
